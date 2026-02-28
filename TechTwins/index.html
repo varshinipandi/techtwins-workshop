@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechTwins | Startup Portfolio</title>
+
+    <!-- Modern Typography: Outfit for headers, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Animated Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Floating Background Shapes -->
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Sticky Navbar with Blur Effect -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo hover-jelly">TechTwins<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <!-- Text split dynamically in JS -->
+            <h1 class="hero-title" id="stagger-title">TechTwins</h1>
+            <h2 class="hero-subtitle delayed-fade" id="subtitle-fade">Double the innovation, limitless possibilities
+            </h2>
+
+            <div class="college-info reveal-fade-up delay-2">
+                <p>SRM Madurai College for Engineering and Technology</p>
+                <p class="highlight">Electronics and Communication Engineering</p>
+            </div>
+
+            <a href="#team" class="btn btn-glow reveal-fade-up delay-3">
+                Meet the Team <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="badge animated-badge">WHO WE ARE</span>
+                <h2 class="section-title">The Masterminds</h2>
+            </div>
+
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="member-card tilt-card reveal-fade-up delay-1">
+                    <div class="card-glow"></div>
+                    <div class="mouse-spotlight"></div>
+                    <div class="card-content">
+                        <div class="avatar-placeholder"><i class="fas fa-user-astronaut"></i></div>
+                        <h3 class="member-name">K. Silakini</h3>
+                        <p class="member-role">Full Stack Developer</p>
+
+                        <div class="skills-container wrapper-stagger">
+                            <span class="skill-pill">Java</span>
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">React</span>
+                        </div>
+
+                        <p class="member-goal">
+                            "Learning Full Stack with AI and building real-world projects."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="member-card tilt-card reveal-fade-up delay-2">
+                    <div class="card-glow"></div>
+                    <div class="mouse-spotlight"></div>
+                    <div class="card-content">
+                        <div class="avatar-placeholder"><i class="fas fa-user-ninja"></i></div>
+                        <h3 class="member-name">Varshini P</h3>
+                        <p class="member-role">Full Stack Developer</p>
+
+                        <div class="skills-container wrapper-stagger">
+                            <span class="skill-pill">Frontend</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">Python</span>
+                        </div>
+
+                        <p class="member-goal">
+                            "Learning Full Stack with AI and building real-world projects."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="vision-section">
+        <div class="container vision-container reveal-scale-up">
+            <div class="vision-content">
+                <div class="icon-pulse-wrapper">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                </div>
+                <h2 class="vision-text" id="vision-dance-text">Collaborative Edition – Showcasing Teamwork, Shared
+                    Vision, and Combined
+                    Innovation.</h2>
+                <div class="decorative-line glowing-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <span class="badge animated-badge">GET IN TOUCH</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+
+            <div class="contact-grid reveal-fade-up delay-1">
+                <a href="mailto:varshisila@gmail.com" class="contact-link-card hover-lift">
+                    <div class="icon-wrapper bounce-on-hover">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Email</h3>
+                        <p>varshisila@gmail.com</p>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/varshini-p-b710b3284/" target="_blank" rel="noopener noreferrer"
+                    class="contact-link-card hover-lift">
+                    <div class="icon-wrapper bounce-on-hover">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/varshini-p</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/varshinipandi" target="_blank" rel="noopener noreferrer"
+                    class="contact-link-card hover-lift">
+                    <div class="icon-wrapper bounce-on-hover">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>GitHub</h3>
+                        <p>github.com/varshinipandi</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>Built by Team <span class="highlight-text">TechTwins</span> | 3rd Year</p>
+                <p>&copy; <span id="current-year"></span> All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
